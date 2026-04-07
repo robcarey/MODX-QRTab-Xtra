@@ -1,0 +1,25 @@
+Changelog for QR Tab
+====================================
+
+QR Tab 1.0.0-pl (2026-04-07)
+------------------------------------
+- Initial public release
+- Server-side QR code generation using chillerlan/php-qrcode (bundled)
+- SVG and PNG output saved to configurable directory
+- Custom colours: background, data pattern, finder border, finder eye
+- Centre logo overlay with automatic error-correction elevation to High
+- Configurable pixel dimensions for print-ready output (default: 800px)
+- Circular dot style with adjustable radius
+- SVG gradient fills: linear (diagonal, horizontal, vertical) and radial
+- Anti-aliasing control: always, circle-only, square-only, never
+- Custom SVG defs injection for advanced styling
+- Quiet zone (margin) control: 0-10 modules
+- Smart caching: skips regeneration when resource URL is unchanged
+- Force-regenerate button bypasses cache for on-demand refresh
+- QR Code tab injected on resource editor for configured template IDs
+- One-click SVG and PNG download buttons
+- SVG to PNG conversion via sharp-cli with GD fallback
+- Plugin installed under "QR-Tab" category
+- 21 system settings across four areas (qrtab, qrtab_qrcode, qrtab_style, qrtab_gradient)
+- Lexicon support (English) with descriptive setting labels
+- Auto-incrementing build versioning system
